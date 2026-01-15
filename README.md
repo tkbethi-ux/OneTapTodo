@@ -45,23 +45,6 @@ Built with care by **Tharun**.
 MIT License
 
 
----
-
-## 🆘 `SUPPORT.md`
-
-```md
-# OneTapTodo Support
-
-Thank you for using **OneTapTodo** 🙏
-
-If you need help, have questions, or want to report a bug, please reach out:
-
-📧 **Email:** tkbethi@gmail.com
-
-We usually respond within 24–48 hours.
-
----
-
 ## Privacy Policy
 
 OneTapTodo does **not** collect, store, or share any personal data.
